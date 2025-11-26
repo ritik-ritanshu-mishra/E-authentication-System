@@ -1,5 +1,5 @@
 # E Authentication System
-This project is part of a Capstone Project course. Here we develop an E-Authentication system which can be used over a web application. This repository implements this concept using Django framework.
+Here we develop an E-Authentication system which can be used over a web application. This repository implements this concept using Django framework.
 
 The E Authentication system utilizes two authentication features:
 <ul>
@@ -19,4 +19,5 @@ The E Authentication system utilizes two authentication features:
  
  <b> Before running this application on your system, you are requested to change the sender email ID and password in settings. You are also required to change the location variable value present in views.py file.</b>
 
-<p> Video of the working of this project is available at <a href="https://www.linkedin.com/posts/sclandestined_applicationsecurity-eauth-capstone-activity-6617024893496193024-7-iw"> LinkedIn </a>.</p>
+# <p> Video of the working of this project is available at <a href=""> LinkedIn </a>.</p>
+
